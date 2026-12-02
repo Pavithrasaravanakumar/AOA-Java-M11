@@ -1,10 +1,10 @@
 # EX 1A Print All Numbers
 
-## DATE: 17-04-2026
+## DATE: 24-08-2026
 
-### Developed By: Aaron H
+### Developed By: Pavithra S
 
-### Register Number: 212223040001
+### Register Number: 212223220073
 
 ## AIM:
 
